@@ -1,6 +1,6 @@
 # Projeto Tocha: download
 
-Protótipo 0.6.1 de um jogo de ação para Android, ainda em teste.
+Protótipo 0.8.1 de um jogo de ação para Android, ainda em teste.
 
 ## [Baixar o APK](https://github.com/UFF-ArthurMta/ProjetoTocha-downloads/releases/download/v0.1.0-prototipo/ProjetoTocha.apk)
 
